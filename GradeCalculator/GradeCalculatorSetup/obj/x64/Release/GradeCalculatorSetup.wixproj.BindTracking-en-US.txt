@@ -1,0 +1,7 @@
+BuiltPdbOutput	C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\obj\x64\Release\en-US\GradeCalculatorSetup.wixpdb
+BuiltTargetOutput	C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\obj\x64\Release\en-US\GradeCalculatorSetup.msi
+Input	C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculator\bin\Release\net10.0-windows\GradeCalculator.deps.json
+Input	C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculator\bin\Release\net10.0-windows\GradeCalculator.dll
+Input	C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculator\bin\Release\net10.0-windows\GradeCalculator.exe
+Input	C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculator\bin\Release\net10.0-windows\GradeCalculator.runtimeconfig.json
+Intermediate	C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\obj\x64\Release\en-US\#cab1.cab

@@ -1,0 +1,19 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+
+	<Package
+		Name="GradeCalculator Setup"
+		Manufacturer="ClementRaju"
+		Version="1.0.0"
+		UpgradeCode="{1D2BB087-0374-4BF7-9E72-30D292D3FD32}">
+
+		<MajorUpgrade DowngradeErrorMessage="!(loc.DowngradeError)" />
+
+		<MediaTemplate EmbedCab="yes" />
+
+		<Feature Id="Main">
+			<ComponentGroupRef Id="ExampleComponents" />
+		</Feature>
+
+	</Package>
+
+</Wix>

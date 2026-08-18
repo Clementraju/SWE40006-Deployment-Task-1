@@ -1,0 +1,27 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+
+	<Fragment>
+
+		<ComponentGroup Id="ExampleComponents" Directory="INSTALLFOLDER">
+
+			<Component>
+				<File Source="GradeCalculator.exe" />
+			</Component>
+
+			<Component>
+				<File Source="GradeCalculator.dll" />
+			</Component>
+
+			<Component>
+				<File Source="GradeCalculator.deps.json" />
+			</Component>
+
+			<Component>
+				<File Source="GradeCalculator.runtimeconfig.json" />
+			</Component>
+
+		</ComponentGroup>
+
+	</Fragment>
+
+</Wix>

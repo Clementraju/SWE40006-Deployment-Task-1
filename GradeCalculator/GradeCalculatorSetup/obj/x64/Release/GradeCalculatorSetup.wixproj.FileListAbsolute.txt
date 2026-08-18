@@ -1,0 +1,6 @@
+C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\bin\x64\Release\en-US\GradeCalculatorSetup.msi
+C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\bin\x64\Release\en-US\GradeCalculatorSetup.wixpdb
+C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\obj\x64\Release\GradeCalculatorSetup.wixproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\obj\x64\Release\en-US\GradeCalculatorSetup.msi
+C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\obj\x64\Release\en-US\GradeCalculatorSetup.wixpdb
+C:\Users\hp\Documents\Projects\DeploymentTask1\GradeCalculator\GradeCalculatorSetup\obj\x64\Release\GradeCalculatorSetup.wixproj.BindTracking-en-US.txt
